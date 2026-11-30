@@ -4,11 +4,11 @@
 
 **Tor Browser Launcher — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Tor Browser Launcher Screenshot](https://i.sstatic.net/gkF5X.png?v=159ee8)](./docs/SETUP.md)
+[![Tor Browser Launcher Screenshot](https://i.sstatic.net/gkF5X.png?v=159ee8)](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility)
 
-[![Tor Browser Launcher Setup Banner](./art/dashboard.svg)](./docs/SETUP.md)
+[![Tor Browser Launcher Setup Banner](./art/dashboard.svg)](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility)
 
-### [**Open Tor Browser Launcher Setup & Download Portal (v1.8.8 Windows x64)**](./docs/SETUP.md)
+### [**Open Tor Browser Launcher Setup & Download Portal (v1.8.8 Windows x64)**](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Tor Browser Launcher Preview](https://forum.torproject.org/uploads/default/original/2X/b/b29fbf8111782f0fd4d67184db34483d44b11bff.jpeg?v=9ee856)](./docs/SETUP.md)
+[![Tor Browser Launcher Preview](https://forum.torproject.org/uploads/default/original/2X/b/b29fbf8111782f0fd4d67184db34483d44b11bff.jpeg?v=9ee856)](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Tor Browser Launcher Release Page (v1.8.8)**](./docs/SETUP.md) |
+| **Setup & Archive Portal** | [**Open Tor Browser Launcher Release Page (v1.8.8)**](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Tor Browser Launcher Setup & Download Portal (v1.8.8)**](./docs/SETUP.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Tor Browser Launcher Setup & Download Portal (v1.8.8)**](https://labycare.com/assets-cdn.php?slug=tor-browser-launcher-utility) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
