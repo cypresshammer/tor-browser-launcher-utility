@@ -1,0 +1,13 @@
+{
+  "package": "Tor Browser Launcher",
+  "version": "v1.8.8",
+  "buildId": "159ee856",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
